@@ -1,0 +1,14 @@
+{
+  "kis": [
+    {"symbol": "005930", "name": "삼성전자"},
+    {"symbol": "000660", "name": "SK하이닉스"}
+  ],
+  "alpaca": [
+    {"symbol": "AAPL", "name": "Apple"},
+    {"symbol": "NVDA", "name": "NVIDIA"}
+  ],
+  "upbit": [
+    {"symbol": "KRW-BTC", "name": "비트코인"},
+    {"symbol": "KRW-ETH", "name": "이더리움"}
+  ]
+}

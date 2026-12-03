@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+logs/
+*.tmp
+positions.json
+cumulative_pnl.json
+손익기록.txt
+heartbeat.json
+scheduler.pid
+.kis_token.json
+.fx_cache.json
+
+# 개발 도구 폴더
+.claude-flow/
+README.backup.md
+push.bat
+commit_msg.txt
+push_log.txt
